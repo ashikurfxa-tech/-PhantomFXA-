@@ -31,7 +31,7 @@ const CFG = {
     GC_TOKEN:    process.env.GC_TOKEN || '',
     TC_AUTH:     process.env.TC_AUTH  || '',
     DATA_FILE:   '/tmp/botdata.json',
-    FREE_USERS:  ['8157936845'],
+    FREE_USERS:  ['8294558143'],
     SLIDE_IMAGES:[
         'https://picsum.photos/seed/bd1/800/500',
         'https://picsum.photos/seed/bd2/800/500',
